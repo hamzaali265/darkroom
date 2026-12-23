@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="docs/logo.png" width="96" alt="Darkroom logo" />
+
 # Darkroom
 
 **What if mobile interfaces felt like real physical objects?**
