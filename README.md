@@ -13,7 +13,7 @@ A tactile, cinematic photo roll you develop by hand — built in pure Flutter wi
 
 <br />
 
-![Darkroom — from red safelight film roll to chemical tray development and scrapbook page turns](docs/preview.png)
+<img src="docs/demo.gif" width="320" alt="Darkroom demo — from red safelight film roll to chemical tray development and scrapbook page turns" />
 
 </div>
 
